@@ -1,0 +1,7 @@
+STU001|Ratul Ahmed|ratul@iubat.edu|01711-000001|CSE|3rd|3.750000
+STU002|Nadia Islam|nadia@iubat.edu|01711-000002|CSE|3rd|3.500000
+STU003|Tanvir Hasan|tanvir@iubat.edu|01711-000003|EEE|5th|3.200000
+STU004|Mitu Begum|mitu@iubat.edu|01711-000004|BBA|1st|3.900000
+STU005|Sumon Chandra|sumon@iubat.edu|01711-000005|CSE|1st|2.800000
+25203090|Md.Mahfuzur Rahman|md.mahfuzurm4@gmail.com|01613487008|BCSE|3rd|4.000000
+25203205|Abdullah khalid ridoy|abdu@gmail.com|01397564|CSE|4th|4.000000

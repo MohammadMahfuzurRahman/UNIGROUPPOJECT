@@ -1,0 +1,4 @@
+25203205|25203205|Student|25203205
+admin|admin123|Admin|
+registrar|reg123|Registrar|
+teacher|teach123|Teacher|

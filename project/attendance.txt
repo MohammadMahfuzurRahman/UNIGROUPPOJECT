@@ -1,0 +1,6 @@
+STU001|Ratul Ahmed|01/05/2026|0
+STU002|Nadia Islam|01/05/2026|1
+STU003|Tanvir Hasan|01/05/2026|1
+STU004|Mitu Begum|01/05/2026|0
+STU005|Sumon Chandra|01/05/2026|0
+25203090|Md.Mahfuzur Rahman|01/05/2026|1
